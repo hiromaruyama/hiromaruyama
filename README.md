@@ -6,10 +6,7 @@ I'm interested in Artificial Intelligence, Machine Learning, Data Science, and S
 I use GitHub as a platform to share my projects, technical explorations, and learning journey.
 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hiromaruyama.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/hiroki-maruyama)
-[![AI Club](https://img.shields.io/badge/AI_Club-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hhsai_club)
-
+[Portfolio](https://hiromaruyama.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/hiroki-maruyama) | [AI Club](https://www.instagram.com/hhsai_club)
 ---
 
 ## 💻 Tech Stack
